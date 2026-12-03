@@ -76,11 +76,13 @@ A curated list of awesome laser-cutting resources.
 
 ## Apps
 
+- [DepthCraft] - Free client-side browser generators for 10-cut laser kerf gauges, finger-joint boxes, conical tumbler wraps, living hinges, involute gears, photo dithering, and 16-bit LightBurn depth maps.
 - [FlatFab] - Design and fabricate 3D objects.
 - [Makercase] - Webapp for designing boxes and project cases
     for laser cutters and CNC routers.
 - [NC Viewer] - Browser based G-Code viewer and editor.
 
+[DepthCraft]: https://depthcraft3d.com/
 [FlatFab]: http://flatfab.com
 [Makercase]: https://www.makercase.com
 [NC Viewer]: https://ncviewer.com/
