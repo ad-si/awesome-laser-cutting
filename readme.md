@@ -77,11 +77,14 @@ A curated list of awesome laser-cutting resources.
 ## Apps
 
 - [FlatFab] - Design and fabricate 3D objects.
+- [KerfSheet] - Browser-local true-shape DXF/SVG nesting, laser cost estimator,
+    and Deepnest Error 522 repair tool.
 - [Makercase] - Webapp for designing boxes and project cases
     for laser cutters and CNC routers.
 - [NC Viewer] - Browser based G-Code viewer and editor.
 
 [FlatFab]: http://flatfab.com
+[KerfSheet]: https://kerfsheet.com/
 [Makercase]: https://www.makercase.com
 [NC Viewer]: https://ncviewer.com/
 
