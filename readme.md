@@ -77,11 +77,14 @@ A curated list of awesome laser-cutting resources.
 ## Apps
 
 - [FlatFab] - Design and fabricate 3D objects.
+- [Laser Maker] - Free browser makers for boxes, stands, signs, coasters and more,
+    with a 3D preview and SVG/DXF download.
 - [Makercase] - Webapp for designing boxes and project cases
     for laser cutters and CNC routers.
 - [NC Viewer] - Browser based G-Code viewer and editor.
 
 [FlatFab]: http://flatfab.com
+[Laser Maker]: https://tibbixel.com/laser-maker/
 [Makercase]: https://www.makercase.com
 [NC Viewer]: https://ncviewer.com/
 
