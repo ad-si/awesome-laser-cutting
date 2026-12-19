@@ -77,11 +77,13 @@ A curated list of awesome laser-cutting resources.
 ## Apps
 
 - [FlatFab] - Design and fabricate 3D objects.
+- [LayerSVG] - Browser-based image to SVG converter that makes cut lines or engraving fills, sized in millimetres.
 - [Makercase] - Webapp for designing boxes and project cases
     for laser cutters and CNC routers.
 - [NC Viewer] - Browser based G-Code viewer and editor.
 
 [FlatFab]: http://flatfab.com
+[LayerSVG]: https://layersvg.com
 [Makercase]: https://www.makercase.com
 [NC Viewer]: https://ncviewer.com/
 
