@@ -80,10 +80,13 @@ A curated list of awesome laser-cutting resources.
 - [Makercase] - Webapp for designing boxes and project cases
     for laser cutters and CNC routers.
 - [NC Viewer] - Browser based G-Code viewer and editor.
+- [PhotoToLaser] - Browser-local photo dithering (Jarvis/Stucki) and
+    16-bit 3D relief depth map tool for LightBurn, diode, CO2, and fiber lasers.
 
 [FlatFab]: http://flatfab.com
 [Makercase]: https://www.makercase.com
 [NC Viewer]: https://ncviewer.com/
+[PhotoToLaser]: https://www.phototolaser.com
 
 
 ## On Demand Laser Cutting
